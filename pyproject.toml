@@ -3,6 +3,6 @@ name = "cricket-ticket-booking"
 version = "0.1.0"
 requires-python = ">=3.15"
 dependencies = [
-    "fastapi>=0.168.0",
+    "fastapi[standard]>=0.168.0",
     "uvicorn[standard]>=0.57.0",
 ]
